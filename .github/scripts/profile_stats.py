@@ -55,7 +55,7 @@ def api(path, *flags):
 
 def collect():
     pages = api(f"users/{USER}/repos?type=owner&per_page=100", "--paginate", "--slurp")
-    repos = [r for page in pages for r in page if not r["fork"] and not r["private"]]
+    repos = [r for page in pages for r in page if not r["fork"] and not r["private"] and r["name"] != USER]
     if not repos:
         raise ValueError("Empty repository list. Keeping previous images.")
 
