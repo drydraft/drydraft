@@ -220,19 +220,20 @@ def render_block(state: dict) -> str:
     if recent:
         recent_html = "最近涂鸦：" + " · ".join(f'<a href="https://github.com/{u}">@{u}</a>' for u in recent)
     else:
-        recent_html = "点任意格子上色留痕（自动顺次换色，约 15 秒刷新）"
+        recent_html = "点任意格子上色留痕 · 约 15 秒刷新"
 
     return f"""{START_MARKER}
-<table>
+<div align="center">
+<table align="center">
   <tr>
-    <td width="42%" align="center" valign="top">
+    <td width="430" align="center" valign="top">
       <p><strong>井字棋 · Tic-Tac-Toe</strong></p>
       <p>
         {ttt_html}
       </p>
       <p><sub>{ttt_footer}<br>{ttt_score}</sub></p>
     </td>
-    <td width="58%" align="center" valign="top">
+    <td width="430" align="center" valign="top">
       <p><strong>访客像素画板 · 8×5 Canvas</strong></p>
       <p>
         {px_html}
@@ -241,6 +242,7 @@ def render_block(state: dict) -> str:
     </td>
   </tr>
 </table>
+</div>
 {END_MARKER}"""
 
 

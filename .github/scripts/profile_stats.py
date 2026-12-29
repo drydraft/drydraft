@@ -331,10 +331,7 @@ def main():
         (ASSETS / f"top-langs-{theme_name}.svg").write_text(
             render_langs_card(data, palette), encoding="utf-8", newline="\n"
         )
-        (ASSETS / f"contrib-3d-{theme_name}.svg").write_text(
-            render_contrib_3d_card(data, palette), encoding="utf-8", newline="\n"
-        )
-    print(f"Rendered stats + 3D skyline: contribs={data['contribs']} commits={data['commits']} prs={data['prs']} repos={data['repos']} stars={data['stars']}")
+    print(f"Rendered stats: contribs={data['contribs']} commits={data['commits']} prs={data['prs']} repos={data['repos']} stars={data['stars']}")
 
 
 if __name__ == "__main__":
