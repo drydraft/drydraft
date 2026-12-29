@@ -30,10 +30,10 @@ jobs:
         run: python3 .github/scripts/profile_stats.py
       - name: Commit updated images
         run: |
-          git add -- assets/{github-stats,top-langs}-{light,dark}.svg
+          git add -- assets/{github-stats,top-langs,contrib-3d}-{light,dark}.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh public repository stats'
+          git commit -m 'Refresh public repository stats and 3D skyline'
           git pull --rebase origin main
           git push origin HEAD:main

@@ -55,9 +55,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg">
-  <img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D 贡献建筑群">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-3d-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib-3d-light.svg">
+  <img src="assets/contrib-3d-light.svg" width="100%" alt="近 20 周 3D 贡献地形">
 </picture>
 
 <picture>
