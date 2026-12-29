@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="108" viewBox="0 0 768 108" role="img" aria-labelledby="name">
+  <title id="name">drydraft</title>
+  <style>
+    .plane { transform: translate(700px,47px) rotate(-30.5deg) }
+    @supports (offset-path: path('M0 0L1 1')) {
+      .plane {
+        transform:none; offset-path:path('M324 70C413 78 461 11 518 30C570 47 525 112 495 79C467 48 512 33 557 61C601 89 644 80 700 47');
+        offset-anchor:0 0; offset-rotate:auto; offset-distance:100%;
+      }
+    }
+    @keyframes rise { from { opacity:0; transform:translateY(9px) } to { opacity:1; transform:translateY(0) } }
+    @keyframes trace { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
+    @keyframes fly { from { offset-distance:0% } to { offset-distance:100% } }
+    @keyframes unfold { from { opacity:0; transform:scale(.1) } to { opacity:1; transform:scale(1) } }
+    @media (prefers-reduced-motion: no-preference) {
+      .letter { animation:rise .38s cubic-bezier(.2,.8,.2,1) backwards }
+      .dot { animation:rise .32s .34s backwards }
+      @supports (offset-path: path('M0 0L1 1')) {
+        .plane {
+          animation:fly 1.34s .48s cubic-bezier(.33,.02,.24,1) backwards
+        }
+        .fold { animation:unfold .24s .48s ease-out backwards }
+        .route { animation:trace 1.34s .48s cubic-bezier(.33,.02,.24,1) backwards }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="flight-mask" maskUnits="userSpaceOnUse" x="315" y="0" width="400" height="108">
+      <path class="route" d="M324 70C413 78 461 11 518 30C570 47 525 112 495 79C467 48 512 33 557 61C601 89 644 80 700 47" pathLength="1" fill="none" stroke="white" stroke-width="5" stroke-dasharray="1 1"/>
+    </mask>
+  </defs>
+  <g fill="#17202a" fill-rule="evenodd" transform="translate(1 17)">
+    <g transform="translate(0 0)"><path class="letter" style="animation-delay:0ms" d="M32 0H43V59H32V54Q27 60 19 60C8 60 0 51 0 39S8 18 19 18Q27 18 32 24ZM32 39C32 24 11 24 11 39S32 54 32 39Z"/></g>
+    <g transform="translate(49 0)"><path class="letter" style="animation-delay:40ms" d="M0 19H11V26Q15 17 26 18V29Q11 28 11 42V59H0Z"/></g>
+    <g transform="translate(77 0)"><path class="letter" style="animation-delay:80ms" d="M0 19H12L23 46L33 19H45L27 64Q23 76 10 76H5V66H10Q16 66 18 59Z"/></g>
+    <g transform="translate(123 0)"><path class="letter" style="animation-delay:120ms" d="M32 0H43V59H32V54Q27 60 19 60C8 60 0 51 0 39S8 18 19 18Q27 18 32 24ZM32 39C32 24 11 24 11 39S32 54 32 39Z"/></g>
+    <g transform="translate(172 0)"><path class="letter" style="animation-delay:160ms" d="M0 19H11V26Q15 17 26 18V29Q11 28 11 42V59H0Z"/></g>
+    <g transform="translate(200 0)"><path class="letter" style="animation-delay:200ms" d="M32 19H43V59H32V54Q27 60 19 60C8 60 0 51 0 39S8 18 19 18Q27 18 32 24ZM32 39C32 24 11 24 11 39S32 54 32 39Z"/></g>
+    <g transform="translate(247 0)"><path class="letter" style="animation-delay:240ms" d="M6 59V29H0V19H6V16Q6 0 22 0H29V10H23Q17 10 17 16V19H28V29H17V59Z"/></g>
+    <g transform="translate(278 0)"><path class="letter" style="animation-delay:280ms" d="M6 8H17V19H28V29H17V43Q17 49 23 49H28V59H20Q6 59 6 45V29H0V19H6Z"/></g>
+  </g>
+  <path d="M324 70C413 78 461 11 518 30C570 47 525 112 495 79C467 48 512 33 557 61C601 89 644 80 700 47" fill="none" mask="url(#flight-mask)" stroke="#139984" stroke-width="2.5" stroke-opacity=".82" stroke-dasharray="6 9" stroke-linecap="round"/>
+  <circle class="dot" cx="322" cy="70" r="7" fill="#00a78e"/>
+  <g class="plane">
+    <g class="fold" stroke-linejoin="round" stroke-width="1.6">
+      <path d="M-3 -24L62 0L8 -2Z" fill="#84efda" stroke="#84efda"/>
+      <path d="M8 -2L62 0L3 12Z" fill="#086e68" stroke="#086e68"/>
+      <path d="M3 12L16 3L62 0Z" fill="#84efda" stroke="#84efda"/>
+      <path d="M13 2L62 0L-1 26Z" fill="#0aac97" stroke="#0aac97"/>
+    </g>
+  </g>
+</svg>

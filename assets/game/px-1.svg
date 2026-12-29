@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img">
+  <title>薄荷绿</title>
+  <style>
+    .c{fill:#00a78e}
+    @media(prefers-color-scheme:dark){.c{fill:#50e3c4}}
+  </style>
+  <rect class="c" x=".5" y=".5" width="23" height="23" rx="5"/>
+</svg>

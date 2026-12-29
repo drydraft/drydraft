@@ -1,0 +1,7 @@
+# Local-only preview & planning docs
+preview.html
+PROFILE_OPTIMIZATION_PLAN.md
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

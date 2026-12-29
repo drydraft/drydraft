@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="26" viewBox="0 0 54 26" role="img">
+  <title>C#</title>
+  <style>
+    .base{fill:#f6f8fa;stroke:#d8dee4} .label{fill:#24292f} .mark{color:#8050be;fill:currentColor}
+    @media(prefers-color-scheme:dark){
+      .base{fill:#161b22;stroke:#30363d} .label{fill:#e6edf3} .mark{color:#be9bff}
+    }
+  </style>
+  <rect class="base" x=".5" y=".5" width="53" height="25" rx="6"/>
+  <g class="mark" transform="translate(8 6) scale(.5833)"><path d="M12 0 23 6V18L12 24 1 18V6Z"/><text x="12" y="16.2" font-size="11" font-family="Arial,sans-serif" font-weight="700" fill="white" text-anchor="middle">C#</text></g>
+  <text class="label" x="28" y="17.4" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">C#</text>
+</svg>

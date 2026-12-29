@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="26" viewBox="0 0 128 26" role="img">
+  <title>Shenzhen, China</title>
+  <style>
+    .base{fill:#f6f8fa;stroke:#d8dee4} .label{fill:#24292f} .mark{color:#008975;fill:none;stroke:currentColor}
+    @media(prefers-color-scheme:dark){
+      .base{fill:#161b22;stroke:#30363d} .label{fill:#e6edf3} .mark{color:#50e3c4}
+    }
+  </style>
+  <rect class="base" x=".5" y=".5" width="127" height="25" rx="6"/>
+  <g class="mark" transform="translate(8 5.8) scale(.85)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 14.5Q2.8 9 2.8 6.4A5.2 5.2 0 0 1 13.2 6.4Q13.2 9 8 14.5Z"/>
+    <circle cx="8" cy="6.4" r="1.8"/>
+  </g>
+  <text class="label" x="26" y="17.4" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Shenzhen, China</text>
+</svg>
